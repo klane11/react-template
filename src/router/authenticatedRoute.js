@@ -4,6 +4,7 @@ import { connect } from 'react-redux';
 import { Redirect, Route } from 'react-router-dom';
 
 class AuthenticatedRoute extends React.Component {
+  // testing a change
   render() {
     return (
       <Route
